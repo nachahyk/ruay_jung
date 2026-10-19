@@ -67,5 +67,21 @@
   "accountTypeBank": "Bank",
   "accountTypeEWallet": "E-Wallet",
   "accountTypeOther": "Other",
-  "accountFormSaveButton": "Add Account"
+  "accountFormSaveButton": "Add Account",
+
+  "profileTitle": "Profile",
+  "profileGuestName": "Guest",
+  "profileGuestBadge": "Guest account",
+  "profileEmailLabel": "Email",
+  "profilePhoneLabel": "Phone",
+  "profileAddressLabel": "Address",
+  "profileMemberSinceLabel": "Member since",
+  "profileNotSet": "Not set",
+  "profileEditButton": "Edit profile",
+  "profileEditTitle": "Edit profile",
+  "profileFullNameLabel": "Full name",
+  "profileFullNameRequired": "Please enter your name",
+  "profileSavedMessage": "Profile updated",
+  "profileSignOut": "Sign out",
+  "navProfile": "Profile"
 }

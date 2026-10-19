@@ -8,6 +8,7 @@ import 'core/widgets/main_shell.dart';
 import 'core/widgets/rj_theme.dart';
 import 'features/accounts/presentation/pages/accounts_page.dart';
 import 'features/budgets/presentation/pages/budgets_page.dart';
+import 'features/profile/presentation/pages/rj_profile_page.dart';
 import 'features/transactions/presentation/pages/overview_page.dart';
 import 'features/transactions/presentation/pages/transaction_form_page.dart';
 import 'features/transactions/presentation/pages/transactions_list_page.dart';
@@ -71,6 +72,9 @@ class RuayJungModule implements AppModule {
             ]),
             StatefulShellBranch(routes: [
               GoRoute(path: AppRoutes.accounts, redirect: _requireSignedIn, builder: (context, state) => const AccountsPage()),
+            ]),
+            StatefulShellBranch(routes: [
+              GoRoute(path: AppRoutes.profile, redirect: _requireSignedIn, builder: (context, state) => const RjProfilePage()),
             ]),
           ],
         ),

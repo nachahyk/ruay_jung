@@ -7,6 +7,7 @@ class AppRoutes {
   static const String transactions = '/ruay-jung/transactions';
   static const String budgets = '/ruay-jung/budgets';
   static const String accounts = '/ruay-jung/accounts';
+  static const String profile = '/ruay-jung/profile';
 
   static const String transactionNew = '/ruay-jung/transactions/new';
   static const String transactionEditPath = '/ruay-jung/transactions/:id/edit';

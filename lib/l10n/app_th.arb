@@ -64,5 +64,21 @@
   "accountTypeBank": "ธนาคาร",
   "accountTypeEWallet": "E-Wallet",
   "accountTypeOther": "อื่นๆ",
-  "accountFormSaveButton": "เพิ่มบัญชี"
+  "accountFormSaveButton": "เพิ่มบัญชี",
+
+  "profileTitle": "โปรไฟล์",
+  "profileGuestName": "ผู้เยี่ยมชม",
+  "profileGuestBadge": "บัญชีผู้เยี่ยมชม",
+  "profileEmailLabel": "อีเมล",
+  "profilePhoneLabel": "เบอร์โทรศัพท์",
+  "profileAddressLabel": "ที่อยู่",
+  "profileMemberSinceLabel": "เป็นสมาชิกตั้งแต่",
+  "profileNotSet": "ยังไม่ได้ระบุ",
+  "profileEditButton": "แก้ไขโปรไฟล์",
+  "profileEditTitle": "แก้ไขโปรไฟล์",
+  "profileFullNameLabel": "ชื่อ-นามสกุล",
+  "profileFullNameRequired": "กรุณากรอกชื่อ",
+  "profileSavedMessage": "อัปเดตโปรไฟล์แล้ว",
+  "profileSignOut": "ออกจากระบบ",
+  "navProfile": "โปรไฟล์"
 }
