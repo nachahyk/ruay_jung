@@ -3,6 +3,7 @@
 class AppRoutes {
   const AppRoutes._();
 
+  static const String splash = '/ruay-jung';
   static const String overview = '/ruay-jung/overview';
   static const String transactions = '/ruay-jung/transactions';
   static const String budgets = '/ruay-jung/budgets';

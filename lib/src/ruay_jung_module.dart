@@ -8,6 +8,7 @@ import 'core/widgets/main_shell.dart';
 import 'core/widgets/rj_theme.dart';
 import 'features/accounts/presentation/pages/accounts_page.dart';
 import 'features/budgets/presentation/pages/budgets_page.dart';
+import 'features/splash/presentation/pages/splash_page.dart';
 import 'features/profile/presentation/pages/rj_profile_page.dart';
 import 'features/transactions/presentation/pages/overview_page.dart';
 import 'features/transactions/presentation/pages/transaction_form_page.dart';
@@ -36,7 +37,7 @@ class RuayJungModule implements AppModule {
   IconData get icon => Icons.savings_outlined;
 
   @override
-  String get entryPath => AppRoutes.overview;
+  String get entryPath => AppRoutes.splash;
 
   String? _requireSignedIn(BuildContext context, GoRouterState state) {
     return authCubit.state is AuthAuthenticated ? null : '/login';
@@ -44,6 +45,11 @@ class RuayJungModule implements AppModule {
 
   @override
   List<RouteBase> get routes => [
+        GoRoute(
+          path: AppRoutes.splash,
+          redirect: _requireSignedIn,
+          builder: (context, state) => const RjTheme(child: SplashPage()),
+        ),
         GoRoute(
           path: AppRoutes.transactionNew,
           redirect: _requireSignedIn,
