@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:core_jung/core_jung.dart' show appPageTransitions;
 import 'package:google_fonts/google_fonts.dart';
 
 import 'package:ruay_jung/src/theme/app_colors.dart';
@@ -8,8 +9,10 @@ import 'package:ruay_jung/src/theme/app_colors.dart';
 abstract class AppTheme {
   const AppTheme._();
 
-  static final light = _build(AppColors.light, Brightness.light);
-  static final dark = _build(AppColors.dark, Brightness.dark);
+  // Getters, not `static final`: a static final is computed once per run and
+  // survives hot reload, so palette edits wouldn't show until a full restart.
+  static ThemeData get light => _build(AppColors.light, Brightness.light);
+  static ThemeData get dark => _build(AppColors.dark, Brightness.dark);
 
   static ThemeData _build(AppColors colors, Brightness brightness) {
     final base = GoogleFonts.workSansTextTheme(
@@ -20,8 +23,10 @@ abstract class AppTheme {
     );
 
     return ThemeData(
+      // Slide in from the right, back out to the right — on every platform.
+      pageTransitionsTheme: appPageTransitions,
       brightness: brightness,
-      scaffoldBackgroundColor: colors.cover,
+      scaffoldBackgroundColor: colors.background,
       canvasColor: colors.cover,
       fontFamily: GoogleFonts.workSans().fontFamily,
       fontFamilyFallback: const ['Noto Sans Thai'],
@@ -29,7 +34,7 @@ abstract class AppTheme {
       colorScheme: ColorScheme(
         brightness: brightness,
         primary: colors.gold,
-        onPrimary: colors.ink,
+        onPrimary: colors.onAccent,
         secondary: colors.emerald,
         onSecondary: colors.onCover,
         error: colors.clay,
@@ -70,10 +75,16 @@ abstract class AppTheme {
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: colors.gold,
-          foregroundColor: colors.ink,
+          foregroundColor: colors.onAccent,
+          // Explicit, so a disabled button still reads on the dark page
+          // (Material's default derives it from the card ink, near-invisible).
+          disabledBackgroundColor: colors.onCover.withValues(alpha: 0.12),
+          disabledForegroundColor: colors.onCover.withValues(alpha: 0.45),
           shape: const StadiumBorder(),
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 14),
-          textStyle: const TextStyle(fontWeight: FontWeight.w700),
+          // Built from the theme's label style: a button's textStyle replaces
+          // (not merges with) the default, so a bare TextStyle drops Work Sans.
+          textStyle: base.labelLarge?.copyWith(fontWeight: FontWeight.w700),
         ),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
@@ -89,7 +100,7 @@ abstract class AppTheme {
       ),
       floatingActionButtonTheme: FloatingActionButtonThemeData(
         backgroundColor: colors.gold,
-        foregroundColor: colors.ink,
+        foregroundColor: colors.onAccent,
         shape: const CircleBorder(),
       ),
       bottomNavigationBarTheme: BottomNavigationBarThemeData(

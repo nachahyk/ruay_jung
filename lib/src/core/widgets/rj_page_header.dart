@@ -4,7 +4,7 @@ import 'package:core_jung/core_jung.dart';
 import 'package:ruay_jung/src/theme/app_colors.dart';
 
 /// Shared header for pushed pages — a back button, a title, a bottom
-/// border, in Ruay Jung's own passbook-cover colors.
+/// border, in Ruay Jung's own theme colors.
 class RjPageHeader extends StatelessWidget implements PreferredSizeWidget {
   const RjPageHeader({super.key, required this.title, this.actions});
 

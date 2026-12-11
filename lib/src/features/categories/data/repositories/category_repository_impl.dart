@@ -12,6 +12,10 @@ class CategoryRepositoryImpl implements CategoryRepository {
   Future<List<Category>> fetchCategories() => _remoteDataSource.fetchCategories();
 
   @override
-  Future<Category> createCategory({required String name, required TransactionKind kind}) =>
-      _remoteDataSource.createCategory(name: name, kind: kind);
+  Future<Category> createCategory({required String name, required TransactionKind kind, String? color}) =>
+      _remoteDataSource.createCategory(name: name, kind: kind, color: color);
+
+  @override
+  Future<Category> updateCategoryColor({required String id, required String color}) =>
+      _remoteDataSource.updateCategoryColor(id: id, color: color);
 }

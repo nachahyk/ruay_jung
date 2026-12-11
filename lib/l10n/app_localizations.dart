@@ -535,6 +535,354 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Profile'**
   String get navProfile;
+
+  /// No description provided for @overviewBudgetFor.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget for {month}'**
+  String overviewBudgetFor(String month);
+
+  /// No description provided for @overviewSpentIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Spent in {month}'**
+  String overviewSpentIn(String month);
+
+  /// No description provided for @overviewRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining budget'**
+  String get overviewRemaining;
+
+  /// No description provided for @overviewOverBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Over budget'**
+  String get overviewOverBudget;
+
+  /// No description provided for @overviewSetBudgetsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Set budgets to see what\'s left'**
+  String get overviewSetBudgetsHint;
+
+  /// No description provided for @overviewPerDay.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} / day'**
+  String overviewPerDay(String amount);
+
+  /// No description provided for @overviewLast7Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 days'**
+  String get overviewLast7Days;
+
+  /// No description provided for @overviewToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get overviewToday;
+
+  /// No description provided for @overviewYesterday.
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get overviewYesterday;
+
+  /// No description provided for @overviewThisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'This month'**
+  String get overviewThisMonth;
+
+  /// No description provided for @overviewTopCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Top categories'**
+  String get overviewTopCategories;
+
+  /// No description provided for @overviewSeeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get overviewSeeAll;
+
+  /// No description provided for @overviewNoSpending.
+  ///
+  /// In en, this message translates to:
+  /// **'No spending yet this month'**
+  String get overviewNoSpending;
+
+  /// No description provided for @overviewVsLastMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% vs last month'**
+  String overviewVsLastMonth(String percent);
+
+  /// No description provided for @overviewNewThisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'New this month'**
+  String get overviewNewThisMonth;
+
+  /// No description provided for @transactionsAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get transactionsAdd;
+
+  /// No description provided for @transactionsThisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'This month'**
+  String get transactionsThisMonth;
+
+  /// No description provided for @budgetsTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total budget'**
+  String get budgetsTotal;
+
+  /// No description provided for @budgetsSpentOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{spent} of {budget} spent'**
+  String budgetsSpentOf(String spent, String budget);
+
+  /// No description provided for @budgetsBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Spending by category'**
+  String get budgetsBreakdown;
+
+  /// No description provided for @budgetsCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get budgetsCategories;
+
+  /// No description provided for @budgetsLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} left'**
+  String budgetsLeft(String amount);
+
+  /// No description provided for @budgetsOver.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} over'**
+  String budgetsOver(String amount);
+
+  /// No description provided for @budgetsNotSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to set a budget'**
+  String get budgetsNotSet;
+
+  /// No description provided for @budgetsSpentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Spent'**
+  String get budgetsSpentLabel;
+
+  /// No description provided for @accountsTotalBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Total balance'**
+  String get accountsTotalBalance;
+
+  /// No description provided for @accountsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 account} other{{count} accounts}}'**
+  String accountsCount(int count);
+
+  /// No description provided for @profilePreferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Preferences'**
+  String get profilePreferences;
+
+  /// No description provided for @profileLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get profileLanguage;
+
+  /// No description provided for @profileTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme'**
+  String get profileTheme;
+
+  /// No description provided for @themeModeSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Match device'**
+  String get themeModeSystem;
+
+  /// No description provided for @themeModeLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get themeModeLight;
+
+  /// No description provided for @themeModeDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get themeModeDark;
+
+  /// No description provided for @transactionFormRepeatLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat'**
+  String get transactionFormRepeatLabel;
+
+  /// No description provided for @transactionFormRepeatHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Added for you each time it comes round.'**
+  String get transactionFormRepeatHint;
+
+  /// No description provided for @repeatNever.
+  ///
+  /// In en, this message translates to:
+  /// **'Never'**
+  String get repeatNever;
+
+  /// No description provided for @repeatDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily'**
+  String get repeatDaily;
+
+  /// No description provided for @repeatWeekly.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly'**
+  String get repeatWeekly;
+
+  /// No description provided for @repeatMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get repeatMonthly;
+
+  /// No description provided for @repeatYearly.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly'**
+  String get repeatYearly;
+
+  /// No description provided for @transactionRepeatAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat this transaction'**
+  String get transactionRepeatAction;
+
+  /// No description provided for @transactionsRepeating.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeating'**
+  String get transactionsRepeating;
+
+  /// No description provided for @recurringNext.
+  ///
+  /// In en, this message translates to:
+  /// **'{frequency} · next {date}'**
+  String recurringNext(String frequency, String date);
+
+  /// No description provided for @recurringStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop repeating'**
+  String get recurringStop;
+
+  /// No description provided for @recurringStopped.
+  ///
+  /// In en, this message translates to:
+  /// **'Stopped repeating'**
+  String get recurringStopped;
+
+  /// No description provided for @recurringSetupFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved, but the repeat couldn\'t be set up. Try again from the transaction.'**
+  String get recurringSetupFailed;
+
+  /// No description provided for @categoryColorLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Color'**
+  String get categoryColorLabel;
+
+  /// No description provided for @categoryEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit category'**
+  String get categoryEditTitle;
+
+  /// No description provided for @profileChangePasswordButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Password'**
+  String get profileChangePasswordButton;
+
+  /// No description provided for @profileChangePasswordTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Change password'**
+  String get profileChangePasswordTitle;
+
+  /// No description provided for @profileCurrentPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Current Password'**
+  String get profileCurrentPasswordLabel;
+
+  /// No description provided for @profileNewPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New Password'**
+  String get profileNewPasswordLabel;
+
+  /// No description provided for @profileConfirmPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm New Password'**
+  String get profileConfirmPasswordLabel;
+
+  /// No description provided for @profilePasswordTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Use at least 6 characters'**
+  String get profilePasswordTooShort;
+
+  /// No description provided for @profilePasswordsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Passwords don\'t match'**
+  String get profilePasswordsDoNotMatch;
+
+  /// No description provided for @profilePasswordMustDiffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a password different from your current one'**
+  String get profilePasswordMustDiffer;
+
+  /// No description provided for @profileWrongCurrentPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Current password is incorrect'**
+  String get profileWrongCurrentPassword;
+
+  /// No description provided for @profilePasswordChanged.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password has been changed.'**
+  String get profilePasswordChanged;
 }
 
 class _AppLocalizationsDelegate

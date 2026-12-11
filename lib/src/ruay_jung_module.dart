@@ -13,12 +13,13 @@ import 'features/profile/presentation/pages/rj_profile_page.dart';
 import 'features/transactions/presentation/pages/overview_page.dart';
 import 'features/transactions/presentation/pages/transaction_form_page.dart';
 import 'features/transactions/presentation/pages/transactions_list_page.dart';
+import 'features/transactions/domain/entities/transaction.dart';
 import 'routes/app_routes.dart';
 
 /// Ruay Jung's [AppModule] implementation — the personal-finance mini-app.
 ///
 /// Namespaced under `/ruay-jung`. Same as Tiaw Jung: a light/dark adaptive
-/// "passbook" theme applied per-route via [RjTheme].
+/// theme (after the "Expense Tracker" kit) applied per-route via [RjTheme].
 ///
 /// Financial data is private per-user (no group/membership concept), so
 /// every route just requires sign-in, same reasoning as Tiaw Jung.
@@ -53,7 +54,10 @@ class RuayJungModule implements AppModule {
         GoRoute(
           path: AppRoutes.transactionNew,
           redirect: _requireSignedIn,
-          builder: (context, state) => const RjTheme(child: TransactionFormPage()),
+          // `extra`: a transaction to repeat (pre-fills the new one).
+          builder: (context, state) => RjTheme(
+            child: TransactionFormPage(template: state.extra is Transaction ? state.extra as Transaction : null),
+          ),
         ),
         GoRoute(
           path: AppRoutes.transactionEditPath,

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:core_jung/core_jung.dart';
 
+import 'package:ruay_jung/src/theme/app_colors.dart';
 import 'package:ruay_jung/src/routes/app_routes.dart';
 
 /// Ruay Jung's launch screen — its logo and name — shown briefly when the app
@@ -24,9 +25,14 @@ class _SplashPageState extends State<SplashPage> {
 
   @override
   Widget build(BuildContext context) {
-    return const MiniAppSplash(
-      logo: AssetImage('assets/logo.png', package: 'ruay_jung'),
+    final colors = AppColors.of(context);
+    // Ruay Jung's slate header band, with its coral accent on the bar.
+    return MiniAppSplash(
+      logo: const AssetImage('assets/logo.png', package: 'ruay_jung'),
       title: 'Ruay Jung',
+      background: [colors.hero, colors.heroDeep],
+      foreground: colors.onHero,
+      accent: colors.gold,
     );
   }
 }

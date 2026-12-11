@@ -33,3 +33,9 @@ export 'src/features/budgets/data/datasources/budget_remote_data_source.dart';
 export 'src/features/budgets/data/repositories/budget_repository_impl.dart';
 export 'src/features/budgets/domain/repositories/budget_repository.dart';
 export 'src/features/budgets/presentation/controllers/budgets_cubit.dart';
+
+export 'src/features/recurring/data/datasources/recurring_remote_data_source.dart';
+export 'src/features/recurring/data/repositories/recurring_repository_impl.dart';
+export 'src/features/recurring/domain/entities/recurring_transaction.dart';
+export 'src/features/recurring/domain/repositories/recurring_repository.dart';
+export 'src/features/recurring/presentation/controllers/recurring_cubit.dart';

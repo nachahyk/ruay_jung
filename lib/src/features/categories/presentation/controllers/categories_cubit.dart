@@ -40,9 +40,15 @@ class CategoriesCubit extends Cubit<CategoriesState> {
     return created;
   }
 
-  Future<Category> createCategory({required String name, required TransactionKind kind}) async {
-    final category = await _repository.createCategory(name: name, kind: kind);
+  Future<Category> createCategory({required String name, required TransactionKind kind, String? color}) async {
+    final category = await _repository.createCategory(name: name, kind: kind, color: color);
     emit(state.copyWith(categories: [...state.categories, category]));
     return category;
+  }
+
+  /// Saves [color] ('#RRGGBB') for the category and shows it right away.
+  Future<void> updateCategoryColor(String id, String color) async {
+    final updated = await _repository.updateCategoryColor(id: id, color: color);
+    emit(state.copyWith(categories: [for (final c in state.categories) if (c.id == id) updated else c]));
   }
 }

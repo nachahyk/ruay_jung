@@ -232,4 +232,205 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get navProfile => 'Profile';
+
+  @override
+  String overviewBudgetFor(String month) {
+    return 'Budget for $month';
+  }
+
+  @override
+  String overviewSpentIn(String month) {
+    return 'Spent in $month';
+  }
+
+  @override
+  String get overviewRemaining => 'Remaining budget';
+
+  @override
+  String get overviewOverBudget => 'Over budget';
+
+  @override
+  String get overviewSetBudgetsHint => 'Set budgets to see what\'s left';
+
+  @override
+  String overviewPerDay(String amount) {
+    return '$amount / day';
+  }
+
+  @override
+  String get overviewLast7Days => 'Last 7 days';
+
+  @override
+  String get overviewToday => 'Today';
+
+  @override
+  String get overviewYesterday => 'Yesterday';
+
+  @override
+  String get overviewThisMonth => 'This month';
+
+  @override
+  String get overviewTopCategories => 'Top categories';
+
+  @override
+  String get overviewSeeAll => 'See all';
+
+  @override
+  String get overviewNoSpending => 'No spending yet this month';
+
+  @override
+  String overviewVsLastMonth(String percent) {
+    return '$percent% vs last month';
+  }
+
+  @override
+  String get overviewNewThisMonth => 'New this month';
+
+  @override
+  String get transactionsAdd => 'Add';
+
+  @override
+  String get transactionsThisMonth => 'This month';
+
+  @override
+  String get budgetsTotal => 'Total budget';
+
+  @override
+  String budgetsSpentOf(String spent, String budget) {
+    return '$spent of $budget spent';
+  }
+
+  @override
+  String get budgetsBreakdown => 'Spending by category';
+
+  @override
+  String get budgetsCategories => 'Categories';
+
+  @override
+  String budgetsLeft(String amount) {
+    return '$amount left';
+  }
+
+  @override
+  String budgetsOver(String amount) {
+    return '$amount over';
+  }
+
+  @override
+  String get budgetsNotSet => 'Tap to set a budget';
+
+  @override
+  String get budgetsSpentLabel => 'Spent';
+
+  @override
+  String get accountsTotalBalance => 'Total balance';
+
+  @override
+  String accountsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count accounts',
+      one: '1 account',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get profilePreferences => 'Preferences';
+
+  @override
+  String get profileLanguage => 'Language';
+
+  @override
+  String get profileTheme => 'Theme';
+
+  @override
+  String get themeModeSystem => 'Match device';
+
+  @override
+  String get themeModeLight => 'Light';
+
+  @override
+  String get themeModeDark => 'Dark';
+
+  @override
+  String get transactionFormRepeatLabel => 'Repeat';
+
+  @override
+  String get transactionFormRepeatHint =>
+      'Added for you each time it comes round.';
+
+  @override
+  String get repeatNever => 'Never';
+
+  @override
+  String get repeatDaily => 'Daily';
+
+  @override
+  String get repeatWeekly => 'Weekly';
+
+  @override
+  String get repeatMonthly => 'Monthly';
+
+  @override
+  String get repeatYearly => 'Yearly';
+
+  @override
+  String get transactionRepeatAction => 'Repeat this transaction';
+
+  @override
+  String get transactionsRepeating => 'Repeating';
+
+  @override
+  String recurringNext(String frequency, String date) {
+    return '$frequency · next $date';
+  }
+
+  @override
+  String get recurringStop => 'Stop repeating';
+
+  @override
+  String get recurringStopped => 'Stopped repeating';
+
+  @override
+  String get recurringSetupFailed =>
+      'Saved, but the repeat couldn\'t be set up. Try again from the transaction.';
+
+  @override
+  String get categoryColorLabel => 'Color';
+
+  @override
+  String get categoryEditTitle => 'Edit category';
+
+  @override
+  String get profileChangePasswordButton => 'Change Password';
+
+  @override
+  String get profileChangePasswordTitle => 'Change password';
+
+  @override
+  String get profileCurrentPasswordLabel => 'Current Password';
+
+  @override
+  String get profileNewPasswordLabel => 'New Password';
+
+  @override
+  String get profileConfirmPasswordLabel => 'Confirm New Password';
+
+  @override
+  String get profilePasswordTooShort => 'Use at least 6 characters';
+
+  @override
+  String get profilePasswordsDoNotMatch => 'Passwords don\'t match';
+
+  @override
+  String get profilePasswordMustDiffer =>
+      'Choose a password different from your current one';
+
+  @override
+  String get profileWrongCurrentPassword => 'Current password is incorrect';
+
+  @override
+  String get profilePasswordChanged => 'Your password has been changed.';
 }

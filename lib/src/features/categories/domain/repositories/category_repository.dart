@@ -4,5 +4,8 @@ import 'package:ruay_jung/src/features/categories/domain/entities/transaction_ki
 abstract class CategoryRepository {
   Future<List<Category>> fetchCategories();
 
-  Future<Category> createCategory({required String name, required TransactionKind kind});
+  /// [color] is '#RRGGBB', or null for the automatic color.
+  Future<Category> createCategory({required String name, required TransactionKind kind, String? color});
+
+  Future<Category> updateCategoryColor({required String id, required String color});
 }

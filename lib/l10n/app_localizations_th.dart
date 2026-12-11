@@ -230,4 +230,204 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get navProfile => 'โปรไฟล์';
+
+  @override
+  String overviewBudgetFor(String month) {
+    return 'งบประมาณเดือน $month';
+  }
+
+  @override
+  String overviewSpentIn(String month) {
+    return 'ใช้ไปเดือน $month';
+  }
+
+  @override
+  String get overviewRemaining => 'งบคงเหลือ';
+
+  @override
+  String get overviewOverBudget => 'เกินงบแล้ว';
+
+  @override
+  String get overviewSetBudgetsHint => 'ตั้งงบเพื่อดูยอดคงเหลือ';
+
+  @override
+  String overviewPerDay(String amount) {
+    return '$amount / วัน';
+  }
+
+  @override
+  String get overviewLast7Days => '7 วันที่ผ่านมา';
+
+  @override
+  String get overviewToday => 'วันนี้';
+
+  @override
+  String get overviewYesterday => 'เมื่อวาน';
+
+  @override
+  String get overviewThisMonth => 'เดือนนี้';
+
+  @override
+  String get overviewTopCategories => 'หมวดที่ใช้มากที่สุด';
+
+  @override
+  String get overviewSeeAll => 'ดูทั้งหมด';
+
+  @override
+  String get overviewNoSpending => 'เดือนนี้ยังไม่มีรายจ่าย';
+
+  @override
+  String overviewVsLastMonth(String percent) {
+    return '$percent% เทียบเดือนก่อน';
+  }
+
+  @override
+  String get overviewNewThisMonth => 'ใหม่เดือนนี้';
+
+  @override
+  String get transactionsAdd => 'เพิ่ม';
+
+  @override
+  String get transactionsThisMonth => 'เดือนนี้';
+
+  @override
+  String get budgetsTotal => 'งบทั้งหมด';
+
+  @override
+  String budgetsSpentOf(String spent, String budget) {
+    return 'ใช้ไป $spent จาก $budget';
+  }
+
+  @override
+  String get budgetsBreakdown => 'สัดส่วนรายจ่าย';
+
+  @override
+  String get budgetsCategories => 'หมวดหมู่';
+
+  @override
+  String budgetsLeft(String amount) {
+    return 'เหลือ $amount';
+  }
+
+  @override
+  String budgetsOver(String amount) {
+    return 'เกิน $amount';
+  }
+
+  @override
+  String get budgetsNotSet => 'แตะเพื่อตั้งงบ';
+
+  @override
+  String get budgetsSpentLabel => 'ใช้ไป';
+
+  @override
+  String get accountsTotalBalance => 'ยอดรวมทุกบัญชี';
+
+  @override
+  String accountsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count บัญชี',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get profilePreferences => 'การตั้งค่า';
+
+  @override
+  String get profileLanguage => 'ภาษา';
+
+  @override
+  String get profileTheme => 'ธีม';
+
+  @override
+  String get themeModeSystem => 'ตามอุปกรณ์';
+
+  @override
+  String get themeModeLight => 'สว่าง';
+
+  @override
+  String get themeModeDark => 'มืด';
+
+  @override
+  String get transactionFormRepeatLabel => 'ทำซ้ำ';
+
+  @override
+  String get transactionFormRepeatHint =>
+      'บันทึกให้อัตโนมัติทุกครั้งที่ถึงกำหนด';
+
+  @override
+  String get repeatNever => 'ไม่ทำซ้ำ';
+
+  @override
+  String get repeatDaily => 'ทุกวัน';
+
+  @override
+  String get repeatWeekly => 'ทุกสัปดาห์';
+
+  @override
+  String get repeatMonthly => 'ทุกเดือน';
+
+  @override
+  String get repeatYearly => 'ทุกปี';
+
+  @override
+  String get transactionRepeatAction => 'ทำรายการนี้ซ้ำ';
+
+  @override
+  String get transactionsRepeating => 'รายการประจำ';
+
+  @override
+  String recurringNext(String frequency, String date) {
+    return '$frequency · ครั้งถัดไป $date';
+  }
+
+  @override
+  String get recurringStop => 'หยุดทำซ้ำ';
+
+  @override
+  String get recurringStopped => 'หยุดทำซ้ำแล้ว';
+
+  @override
+  String get recurringSetupFailed =>
+      'บันทึกแล้ว แต่ตั้งค่าการทำซ้ำไม่สำเร็จ ลองใหม่จากรายการนี้';
+
+  @override
+  String get categoryColorLabel => 'สี';
+
+  @override
+  String get categoryEditTitle => 'แก้ไขหมวดหมู่';
+
+  @override
+  String get profileChangePasswordButton => 'เปลี่ยนรหัสผ่าน';
+
+  @override
+  String get profileChangePasswordTitle => 'เปลี่ยนรหัสผ่าน';
+
+  @override
+  String get profileCurrentPasswordLabel => 'รหัสผ่านปัจจุบัน';
+
+  @override
+  String get profileNewPasswordLabel => 'รหัสผ่านใหม่';
+
+  @override
+  String get profileConfirmPasswordLabel => 'ยืนยันรหัสผ่านใหม่';
+
+  @override
+  String get profilePasswordTooShort => 'ใช้อย่างน้อย 6 ตัวอักษร';
+
+  @override
+  String get profilePasswordsDoNotMatch => 'รหัสผ่านไม่ตรงกัน';
+
+  @override
+  String get profilePasswordMustDiffer =>
+      'กรุณาเลือกรหัสผ่านที่ต่างจากรหัสผ่านปัจจุบัน';
+
+  @override
+  String get profileWrongCurrentPassword => 'รหัสผ่านปัจจุบันไม่ถูกต้อง';
+
+  @override
+  String get profilePasswordChanged => 'เปลี่ยนรหัสผ่านเรียบร้อยแล้ว';
 }

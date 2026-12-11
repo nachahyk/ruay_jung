@@ -10,6 +10,7 @@ Category _categoryFromMap(Map<String, dynamic> map) {
     id: map['id'] as String,
     name: map['name'] as String,
     kind: _kindFromString(map['kind'] as String),
+    color: map['color'] as String?,
   );
 }
 
@@ -23,12 +24,17 @@ class CategoryRemoteDataSource {
     return rows.map(_categoryFromMap).toList();
   }
 
-  Future<Category> createCategory({required String name, required TransactionKind kind}) async {
+  Future<Category> createCategory({required String name, required TransactionKind kind, String? color}) async {
     final row = await _client
         .from('rj_categories')
-        .insert({'name': name, 'kind': kind.name})
+        .insert({'name': name, 'kind': kind.name, 'color': ?color})
         .select()
         .single();
+    return _categoryFromMap(row);
+  }
+
+  Future<Category> updateCategoryColor({required String id, required String color}) async {
+    final row = await _client.from('rj_categories').update({'color': color}).eq('id', id).select().single();
     return _categoryFromMap(row);
   }
 }
